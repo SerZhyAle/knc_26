@@ -2,9 +2,7 @@
 
 Turn-based survival puzzle game for Web and PWA. The player controls the Monster, reaches the Exit, and survives Kryvavitsa plus shuffled Shadows.
 
-Current status: MVP implementation is present in TypeScript/Vite. GitHub Pages deployment is configured through `.github/workflows/deploy.yml`.
-
-Public URL: <https://serzhyale.github.io/knc_26/>
+The game now lives at <https://knc.sza.od.ua/play/>, developed in [SerZhyAle/KnC](https://github.com/SerZhyAle/KnC). This repository keeps the 2026 TypeScript/Vite edition and the historical archive; its old Pages address only redirects to the new site (`redirect/`, published by `.github/workflows/deploy.yml`).
 
 ## History
 
@@ -12,7 +10,7 @@ KnC started as a DOS game dated 13 February 1999. The archived first version liv
 
 The 2003-2005 Windows-era archives under `OLD/KNC3/` and `OLD/KnC_NEW/` document the Visual Basic rewrites: GUI forms, multilingual resource files, registry-backed settings, and skin/GIF sprite experiments. The 2026 release is a Web/PWA remake rather than a byte-for-byte clone: it keeps the turn-based survival puzzle identity, Original 1999 visual mode, and Windows 2003 skin mode while modernizing persistence, input, deployment, and browser support.
 
-Detailed history, version archaeology, and current implementation notes are documented in [docs/HISTORY.md](docs/HISTORY.md). The public site version is available at <https://serzhyale.github.io/knc_26/history/>.
+Detailed history, version archaeology, and current implementation notes are documented in [docs/HISTORY.md](docs/HISTORY.md). The public site version is available at <https://knc.sza.od.ua/history/>.
 
 ## Run
 
@@ -59,10 +57,10 @@ The MVP release `26.06.01.0047` contains the complete browser implementation: pu
 
 ## Public Pages
 
-- Game: <https://serzhyale.github.io/knc_26/>
-- History: <https://serzhyale.github.io/knc_26/history/>
-- About: <https://serzhyale.github.io/knc_26/about/>
-- Privacy: <https://serzhyale.github.io/knc_26/privacy/>
+- Game: <https://knc.sza.od.ua/play/>
+- History: <https://knc.sza.od.ua/history/>
+- Site: <https://knc.sza.od.ua/>
+- Privacy: <https://knc.sza.od.ua/privacy/>
 
 ## Data And Privacy
 

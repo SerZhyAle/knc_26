@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KnC: Kryvavitsa and the Monster</title>
+    <link rel="canonical" href="https://knc.sza.od.ua/play/" />
+    <meta http-equiv="refresh" content="0; url=https://knc.sza.od.ua/play/" />
+    <script>
+      // The earlier edition was an installable app: drop its offline copy, then move on.
+      var target = "https://knc.sza.od.ua/play/";
+      var go = function () { location.replace(target); };
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.getRegistrations()
+          .then(function (list) {
+            return Promise.all(list
+              .filter(function (r) { return r.scope.indexOf("/knc_26/") !== -1; })
+              .map(function (r) { return r.unregister(); }));
+          })
+          .then(go, go);
+      } else {
+        go();
+      }
+    </script>
+  </head>
+  <body>
+    <p><a href="https://knc.sza.od.ua/play/">KnC: Kryvavitsa and the Monster</a></p>
+  </body>
+</html>
